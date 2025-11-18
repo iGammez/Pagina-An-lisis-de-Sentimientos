@@ -1,89 +1,89 @@
 {
-  "timestamp": "2025-09-26T21:39:36.890111",
+  "timestamp": "2025-11-12T23:36:31.913865",
   "pruebas": {
     "secuencial": {
       "total_requests": 30,
       "exitosas": 30,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 0.6029707193374634,
-      "tiempo_mediano": 0.36035454273223877,
-      "tiempo_min": 0.2491297721862793,
-      "tiempo_max": 1.4067158699035645,
-      "tiempo_p95": 1.2629852294921875,
-      "desviacion_estandar": 0.38161723253494884
+      "tiempo_promedio": 0.7581494569778442,
+      "tiempo_mediano": 0.6387999057769775,
+      "tiempo_min": 0.2851548194885254,
+      "tiempo_max": 2.296393871307373,
+      "tiempo_p95": 2.2720563411712646,
+      "desviacion_estandar": 0.5220902114654783
     },
     "concurrente": {
       "total_requests": 30,
       "exitosas": 30,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 0.4867624123891195,
-      "tiempo_mediano": 0.32762467861175537,
-      "tiempo_min": 0.26007580757141113,
-      "tiempo_max": 1.5443873405456543,
-      "tiempo_p95": 1.4375743865966797,
-      "desviacion_estandar": 0.35682708443586997
+      "tiempo_promedio": 0.5265239556630452,
+      "tiempo_mediano": 0.4544018507003784,
+      "tiempo_min": 0.3409245014190674,
+      "tiempo_max": 0.9017333984375,
+      "tiempo_p95": 0.8374733924865723,
+      "desviacion_estandar": 0.15851110526326784
     },
     "asincrona": {
       "total_requests": 30,
       "exitosas": 30,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 1.650127100944519,
-      "tiempo_mediano": 1.645821213722229,
-      "tiempo_min": 0.7113282680511475,
-      "tiempo_max": 2.6398355960845947,
-      "tiempo_p95": 2.5293333530426025,
-      "desviacion_estandar": 0.5212361259868361
+      "tiempo_promedio": 1.6228944142659505,
+      "tiempo_mediano": 1.5958365201950073,
+      "tiempo_min": 0.641528844833374,
+      "tiempo_max": 2.804929733276367,
+      "tiempo_p95": 2.513303518295288,
+      "desviacion_estandar": 0.529714855159745
     },
     "volumen_corto": {
       "total_requests": 10,
       "exitosas": 10,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 0.32626190185546877,
-      "tiempo_mediano": 0.29283201694488525,
-      "tiempo_min": 0.2763831615447998,
-      "tiempo_max": 0.5001726150512695,
-      "tiempo_p95": 0.5001726150512695,
-      "desviacion_estandar": 0.06985631820888959
+      "tiempo_promedio": 0.6694728374481201,
+      "tiempo_mediano": 0.4275699853897095,
+      "tiempo_min": 0.2818717956542969,
+      "tiempo_max": 2.4556632041931152,
+      "tiempo_p95": 2.4556632041931152,
+      "desviacion_estandar": 0.6473820984689117
     },
     "volumen_medio": {
       "total_requests": 10,
       "exitosas": 10,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 0.3620760440826416,
-      "tiempo_mediano": 0.2835286855697632,
-      "tiempo_min": 0.265209436416626,
-      "tiempo_max": 1.053711175918579,
-      "tiempo_p95": 1.053711175918579,
-      "desviacion_estandar": 0.243582453904891
+      "tiempo_promedio": 0.6780870199203491,
+      "tiempo_mediano": 0.48216938972473145,
+      "tiempo_min": 0.3447444438934326,
+      "tiempo_max": 1.6049840450286865,
+      "tiempo_p95": 1.6049840450286865,
+      "desviacion_estandar": 0.42271108183347716
     },
     "volumen_largo": {
       "total_requests": 10,
       "exitosas": 10,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 0.3576887845993042,
-      "tiempo_mediano": 0.304490327835083,
-      "tiempo_min": 0.29361820220947266,
-      "tiempo_max": 0.7967889308929443,
-      "tiempo_p95": 0.7967889308929443,
-      "desviacion_estandar": 0.15485574381746217
+      "tiempo_promedio": 0.6044937610626221,
+      "tiempo_mediano": 0.4753739833831787,
+      "tiempo_min": 0.3262510299682617,
+      "tiempo_max": 1.414992332458496,
+      "tiempo_p95": 1.414992332458496,
+      "desviacion_estandar": 0.3314756729802787
     },
     "volumen_muy_largo": {
       "total_requests": 10,
       "exitosas": 10,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 0.4318418264389038,
-      "tiempo_mediano": 0.3015258312225342,
-      "tiempo_min": 0.2786390781402588,
-      "tiempo_max": 1.573599100112915,
-      "tiempo_p95": 1.573599100112915,
-      "desviacion_estandar": 0.40172845565692916
+      "tiempo_promedio": 0.8606520652770996,
+      "tiempo_mediano": 0.6374725103378296,
+      "tiempo_min": 0.3673527240753174,
+      "tiempo_max": 2.1396515369415283,
+      "tiempo_p95": 2.1396515369415283,
+      "desviacion_estandar": 0.6157249515201412
     },
     "volumen_datos": {
       "corto": {
@@ -91,48 +91,48 @@
         "exitosas": 10,
         "fallidas": 0,
         "tasa_exito": 100.0,
-        "tiempo_promedio": 0.32626190185546877,
-        "tiempo_mediano": 0.29283201694488525,
-        "tiempo_min": 0.2763831615447998,
-        "tiempo_max": 0.5001726150512695,
-        "tiempo_p95": 0.5001726150512695,
-        "desviacion_estandar": 0.06985631820888959
+        "tiempo_promedio": 0.6694728374481201,
+        "tiempo_mediano": 0.4275699853897095,
+        "tiempo_min": 0.2818717956542969,
+        "tiempo_max": 2.4556632041931152,
+        "tiempo_p95": 2.4556632041931152,
+        "desviacion_estandar": 0.6473820984689117
       },
       "medio": {
         "total_requests": 10,
         "exitosas": 10,
         "fallidas": 0,
         "tasa_exito": 100.0,
-        "tiempo_promedio": 0.3620760440826416,
-        "tiempo_mediano": 0.2835286855697632,
-        "tiempo_min": 0.265209436416626,
-        "tiempo_max": 1.053711175918579,
-        "tiempo_p95": 1.053711175918579,
-        "desviacion_estandar": 0.243582453904891
+        "tiempo_promedio": 0.6780870199203491,
+        "tiempo_mediano": 0.48216938972473145,
+        "tiempo_min": 0.3447444438934326,
+        "tiempo_max": 1.6049840450286865,
+        "tiempo_p95": 1.6049840450286865,
+        "desviacion_estandar": 0.42271108183347716
       },
       "largo": {
         "total_requests": 10,
         "exitosas": 10,
         "fallidas": 0,
         "tasa_exito": 100.0,
-        "tiempo_promedio": 0.3576887845993042,
-        "tiempo_mediano": 0.304490327835083,
-        "tiempo_min": 0.29361820220947266,
-        "tiempo_max": 0.7967889308929443,
-        "tiempo_p95": 0.7967889308929443,
-        "desviacion_estandar": 0.15485574381746217
+        "tiempo_promedio": 0.6044937610626221,
+        "tiempo_mediano": 0.4753739833831787,
+        "tiempo_min": 0.3262510299682617,
+        "tiempo_max": 1.414992332458496,
+        "tiempo_p95": 1.414992332458496,
+        "desviacion_estandar": 0.3314756729802787
       },
       "muy_largo": {
         "total_requests": 10,
         "exitosas": 10,
         "fallidas": 0,
         "tasa_exito": 100.0,
-        "tiempo_promedio": 0.4318418264389038,
-        "tiempo_mediano": 0.3015258312225342,
-        "tiempo_min": 0.2786390781402588,
-        "tiempo_max": 1.573599100112915,
-        "tiempo_p95": 1.573599100112915,
-        "desviacion_estandar": 0.40172845565692916
+        "tiempo_promedio": 0.8606520652770996,
+        "tiempo_mediano": 0.6374725103378296,
+        "tiempo_min": 0.3673527240753174,
+        "tiempo_max": 2.1396515369415283,
+        "tiempo_p95": 2.1396515369415283,
+        "desviacion_estandar": 0.6157249515201412
       }
     },
     "estres_bd": {
@@ -140,16 +140,16 @@
       "exitosas": 100,
       "fallidas": 0,
       "tasa_exito": 100.0,
-      "tiempo_promedio": 0.32495793342590334,
-      "tiempo_mediano": 0.2993355989456177,
-      "tiempo_min": 0.2521355152130127,
-      "tiempo_max": 1.5614535808563232,
-      "tiempo_p95": 0.3940906524658203,
-      "desviacion_estandar": 0.13955746587830775
+      "tiempo_promedio": 0.5525007367134094,
+      "tiempo_mediano": 0.4270247220993042,
+      "tiempo_min": 0.2974088191986084,
+      "tiempo_max": 2.8005266189575195,
+      "tiempo_p95": 1.268035650253296,
+      "desviacion_estandar": 0.35084675688423284
     }
   },
   "resumen": {
-    "tiempo_promedio_general": 0.5678358403841655,
+    "tiempo_promedio_general": 0.7840967809160551,
     "tasa_exito_promedio": 100.0,
     "pruebas_ejecutadas": 9,
     "recomendaciones": [

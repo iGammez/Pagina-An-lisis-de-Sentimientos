@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Monitoreo - Análisis Emocional</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .dashboard-container {
+            padding: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .metric-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+        .metric-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .metric-label {
+            color: #666;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+        .chart-container {
+            position: relative;
+            height: 300px;
+        }
+        .alert-badge {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .header {
+            color: white;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .refresh-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+        .log-entry {
+            font-size: 0.85rem;
+            padding: 8px;
+            margin: 5px 0;
+            border-left: 3px solid #667eea;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        .log-error {
+            border-left-color: #dc3545;
+        }
+        .log-warning {
+            border-left-color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="header">
+            <h1><i class="bi bi-speedometer2"></i> Dashboard de Monitoreo</h1>
+            <p>Sistema de Análisis Emocional a Color</p>
+            <small id="last-update">Última actualización: Cargando...</small>
+        </div>
+
+        <!-- Alertas Activas -->
+        <div id="alerts-container" class="mb-4"></div>
+
+        <!-- Métricas Principales -->
+        <div class="row">
+            <div class="col-md-3">
+                <div class="metric-card text-center">
+                    <i class="bi bi-palette-fill text-primary" style="font-size: 2rem;"></i>
+                    <div class="metric-value" id="total-palettes">-</div>
+                    <div class="metric-label">Paletas Creadas</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="metric-card text-center">
+                    <i class="bi bi-trash text-danger" style="font-size: 2rem;"></i>
+                    <div class="metric-value" id="total-deleted">-</div>
+                    <div class="metric-label">Paletas Eliminadas</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="metric-card text-center">
+                    <i class="bi bi-lightning text-warning" style="font-size: 2rem;"></i>
+                    <div class="metric-value" id="total-requests">-</div>
+                    <div class="metric-label">Requests Totales</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="metric-card text-center">
+                    <i class="bi bi-exclamation-triangle text-danger" style="font-size: 2rem;"></i>
+                    <div class="metric-value" id="total-errors">-</div>
+                    <div class="metric-label">Errores</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gráficos -->
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="metric-card">
+                    <h5><i class="bi bi-bar-chart"></i> Paletas por Sentimiento</h5>
+                    <div class="chart-container">
+                        <canvas id="sentimentChart"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="metric-card">
+                    <h5><i class="bi bi-pie-chart"></i> Métodos de Análisis</h5>
+                    <div class="chart-container">
+                        <canvas id="methodsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="metric-card">
+                    <h5><i class="bi bi-graph-up"></i> Requests por Código HTTP</h5>
+                    <div class="chart-container">
+                        <canvas id="statusChart"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="metric-card">
+                    <h5><i class="bi bi-clock-history"></i> Actividad Reciente</h5>
+                    <div class="chart-container">
+                        <canvas id="timelineChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Logs Recientes -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="metric-card">
+                    <h5><i class="bi bi-journal-text"></i> Eventos Recientes (Últimos 10)</h5>
+                    <div id="logs-container" style="max-height: 400px; overflow-y: auto;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Base de Datos -->
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="metric-card">
+                    <h5><i class="bi bi-database"></i> Información de Base de Datos</h5>
+                    <table class="table">
+                        <tr>
+                            <td>Paletas Activas</td>
+                            <td class="text-end"><strong id="db-palettes">-</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Tamaño de BD</td>
+                            <td class="text-end"><strong id="db-size">-</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Tasa de Eliminación</td>
+                            <td class="text-end"><strong id="deletion-rate">-</strong></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="metric-card">
+                    <h5><i class="bi bi-shield-check"></i> Estado del Sistema</h5>
+                    <table class="table">
+                        <tr>
+                            <td>Estado API</td>
+                            <td class="text-end"><span class="badge bg-success" id="api-status">Verificando...</span></td>
+                        </tr>
+                        <tr>
+                            <td>Tasa de Errores</td>
+                            <td class="text-end"><strong id="error-rate">-</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Última Paleta</td>
+                            <td class="text-end"><strong id="last-palette">-</strong></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón de Actualización -->
+    <button class="btn btn-primary btn-lg refresh-btn" onclick="refreshDashboard()">
+        <i class="bi bi-arrow-clockwise"></i>
+    </button>
+
+    <script>
+        const API_URL = 'http://localhost:8000';
+        let charts = {};
+
+        async function fetchMetrics() {
+            try {
+                const response = await fetch(`${API_URL}/metrics/summary`);
+                return await response.json();
+            } catch (error) {
+                console.error('Error fetching metrics:', error);
+                return null;
+            }
+        }
+
+        async function fetchLogs() {
+            try {
+                const response = await fetch(`${API_URL}/logs/recent?limit=10`);
+                return await response.json();
+            } catch (error) {
+                console.error('Error fetching logs:', error);
+                return [];
+            }
+        }
+
+        async function fetchAlerts() {
+            try {
+                const response = await fetch(`${API_URL}/alerts`);
+                return await response.json();
+            } catch (error) {
+                console.error('Error fetching alerts:', error);
+                return [];
+            }
+        }
+
+        function updateMetricCards(metrics) {
+            document.getElementById('total-palettes').textContent = 
+                metrics.palettes.created_total || 0;
+            document.getElementById('total-deleted').textContent = 
+                metrics.palettes.deleted_total || 0;
+            document.getElementById('total-requests').textContent = 
+                metrics.api.requests_total || 0;
+            document.getElementById('total-errors').textContent = 
+                metrics.api.errors || 0;
+
+            document.getElementById('db-palettes').textContent = 
+                metrics.palettes.active || 0;
+            document.getElementById('db-size').textContent = 
+                `${metrics.database.size_mb || 0} MB`;
+
+            const deletionRate = metrics.palettes.created_total > 0 
+                ? ((metrics.palettes.deleted_total / metrics.palettes.created_total) * 100).toFixed(1)
+                : 0;
+            document.getElementById('deletion-rate').textContent = `${deletionRate}%`;
+
+            const errorRate = metrics.api.requests_total > 0
+                ? ((metrics.api.errors / metrics.api.requests_total) * 100).toFixed(2)
+                : 0;
+            document.getElementById('error-rate').textContent = `${errorRate}%`;
+
+            document.getElementById('last-update').textContent = 
+                `Última actualización: ${new Date().toLocaleTimeString()}`;
+        }
+
+        function createSentimentChart(data) {
+            const ctx = document.getElementById('sentimentChart');
+            if (charts.sentiment) charts.sentiment.destroy();
+
+            charts.sentiment = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Muy Positivo', 'Positivo', 'Neutral', 'Negativo', 'Muy Negativo'],
+                    datasets: [{
+                        label: 'Paletas',
+                        data: [
+                            data.sentiment_very_positive || 0,
+                            data.sentiment_positive || 0,
+                            data.sentiment_neutral || 0,
+                            data.sentiment_negative || 0,
+                            data.sentiment_very_negative || 0
+                        ],
+                        backgroundColor: ['#28a745', '#4ade80', '#ffc107', '#fb923c', '#dc3545']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { beginAtZero: true }
+                    }
+                }
+            });
+        }
+
+        function createMethodsChart(data) {
+            const ctx = document.getElementById('methodsChart');
+            if (charts.methods) charts.methods.destroy();
+
+            charts.methods = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Híbrido', 'VADER', 'TextBlob', 'Enhanced'],
+                    datasets: [{
+                        data: [
+                            data.method_hybrid || 0,
+                            data.method_vader || 0,
+                            data.method_textblob || 0,
+                            data.method_enhanced || 0
+                        ],
+                        backgroundColor: ['#667eea', '#764ba2', '#f093fb', '#43e97b']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+            });
+        }
+
+        function createStatusChart(data) {
+            const ctx = document.getElementById('statusChart');
+            if (charts.status) charts.status.destroy();
+
+            charts.status = new Chart(ctx, {
+                type: 'pie',
+                data: {
+                    labels: ['200 OK', '400 Bad Request', '404 Not Found', '500 Error'],
+                    datasets: [{
+                        data: [
+                            data.status_200 || 0,
+                            data.status_400 || 0,
+                            data.status_404 || 0,
+                            data.status_500 || 0
+                        ],
+                        backgroundColor: ['#28a745', '#ffc107', '#fd7e14', '#dc3545']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+            });
+        }
+
+        function createTimelineChart(logs) {
+            const ctx = document.getElementById('timelineChart');
+            if (charts.timeline) charts.timeline.destroy();
+
+            // Agrupar logs por tipo de evento
+            const eventCounts = {};
+            logs.forEach(log => {
+                const type = log.event_type || 'GENERAL';
+                eventCounts[type] = (eventCounts[type] || 0) + 1;
+            });
+
+            charts.timeline = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: Object.keys(eventCounts),
+                    datasets: [{
+                        label: 'Eventos',
+                        data: Object.values(eventCounts),
+                        borderColor: '#667eea',
+                        backgroundColor: 'rgba(102, 126, 234, 0.1)',
+                        tension: 0.4,
+                        fill: true
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { beginAtZero: true }
+                    }
+                }
+            });
+        }
+
+        function displayLogs(logs) {
+            const container = document.getElementById('logs-container');
+            container.innerHTML = '';
+
+            if (logs.length === 0) {
+                container.innerHTML = '<p class="text-muted">No hay logs recientes</p>';
+                return;
+            }
+
+            logs.reverse().forEach(log => {
+                const div = document.createElement('div');
+                const levelClass = log.level === 'ERROR' ? 'log-error' 
+                                 : log.level === 'WARNING' ? 'log-warning' 
+                                 : '';
+                div.className = `log-entry ${levelClass}`;
+                
+                const time = log.timestamp ? new Date(log.timestamp).toLocaleTimeString() : '-';
+                div.innerHTML = `
+                    <strong>[${log.level}]</strong> 
+                    ${log.event_type || 'GENERAL'} - 
+                    ${log.message}
+                    <small class="text-muted float-end">${time}</small>
+                `;
+                container.appendChild(div);
+            });
+
+            // Actualizar última paleta
+            const paletteLog = logs.find(l => l.event_type === 'PALETTE_CREATED');
+            if (paletteLog) {
+                const time = new Date(paletteLog.timestamp).toLocaleTimeString();
+                document.getElementById('last-palette').textContent = time;
+            }
+        }
+
+        function displayAlerts(alerts) {
+            const container = document.getElementById('alerts-container');
+            container.innerHTML = '';
+
+            if (alerts.length === 0) return;
+
+            alerts.forEach(alert => {
+                const severity = alert.severity === 'WARNING' ? 'warning' : 'info';
+                const div = document.createElement('div');
+                div.className = `alert alert-${severity} alert-dismissible fade show alert-badge`;
+                div.innerHTML = `
+                    <i class="bi bi-exclamation-triangle"></i>
+                    <strong>${alert.type}:</strong> ${alert.message}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        async function checkAPIStatus() {
+            try {
+                const response = await fetch(`${API_URL}/health`);
+                if (response.ok) {
+                    document.getElementById('api-status').textContent = 'Online';
+                    document.getElementById('api-status').className = 'badge bg-success';
+                } else {
+                    document.getElementById('api-status').textContent = 'Degradado';
+                    document.getElementById('api-status').className = 'badge bg-warning';
+                }
+            } catch (error) {
+                document.getElementById('api-status').textContent = 'Offline';
+                document.getElementById('api-status').className = 'badge bg-danger';
+            }
+        }
+
+        async function refreshDashboard() {
+            const metrics = await fetchMetrics();
+            if (metrics) {
+                updateMetricCards(metrics);
+                if (metrics.detailed_metrics) {
+                    const palettes = metrics.detailed_metrics.palettes || {};
+                    const api = metrics.detailed_metrics.api || {};
+                    
+                    createSentimentChart(palettes);
+                    createMethodsChart(palettes);
+                    createStatusChart(api);
+                }
+            }
+
+            const logs = await fetchLogs();
+            displayLogs(logs);
+            createTimelineChart(logs);
+
+            const alerts = await fetchAlerts();
+            displayAlerts(alerts);
+
+            await checkAPIStatus();
+        }
+
+        // Inicializar dashboard
+        refreshDashboard();
+
+        // Auto-refresh cada 30 segundos
+        setInterval(refreshDashboard, 30000);
+    </script>
+</body>
+</html>
