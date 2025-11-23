@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
             
         } catch (error) {
             console.error("Error completo:", error);
-            showStatus(`❌ Error: ${error.message}<br><br>
+            showStatus(` Error: ${error.message}<br><br>
                 <small style="font-size: 1rem;">
                 Sugerencias:<br>
                 1. Verifica que el backend esté funcionando en ${API_URL}<br>

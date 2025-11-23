@@ -1,0 +1,131 @@
+2025-11-18 14:34:17 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 14:40:12 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 14:40:12 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 14:40:12 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 14:40:14 | [31mERROR[0m | emotion_color_api | lifespan:78 | Error creando admin: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-11-18 15:19:52 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 15:19:53 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 15:19:53 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 15:19:54 | [31mERROR[0m | emotion_color_api | lifespan:78 | Error creando admin: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-11-18 18:08:11 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:08:11 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:08:11 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:08:12 | [31mERROR[0m | emotion_color_api | lifespan:78 | Error creando admin: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-11-18 18:12:12 | [32mINFO[0m | emotion_color_api | lifespan:83 | 👋 Cerrando aplicación
+2025-11-18 18:12:18 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:12:19 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:12:19 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:12:20 | [32mINFO[0m | emotion_color_api | lifespan:76 |  Usuario admin creado (admin/admin123)
+2025-11-18 18:12:26 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:12:27 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:12:27 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:13:34 | [32mINFO[0m | emotion_color_api | lifespan:83 | 👋 Cerrando aplicación
+2025-11-18 18:13:40 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:13:41 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:13:41 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:13:47 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:13:48 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:13:48 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:14:55 | [32mINFO[0m | emotion_color_api | lifespan:83 | 👋 Cerrando aplicación
+2025-11-18 18:15:01 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:15:01 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:15:01 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:15:11 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:15:12 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:15:12 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:15:53 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:15:53 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:15:53 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:15:59 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:16:00 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:16:00 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:16:06 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:16:07 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:16:07 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:16:23 | [32mINFO[0m | emotion_color_api | lifespan:83 | 👋 Cerrando aplicación
+2025-11-18 18:16:30 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:16:31 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:16:31 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:16:37 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:16:38 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:16:38 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:16:45 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:16:45 | [32mINFO[0m | emotion_color_api | <module>:90 | ℹ️ Usuario admin ya existe
+2025-11-18 18:18:58 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:18:59 | [32mINFO[0m | emotion_color_api | <module>:90 | ℹ️ Usuario admin ya existe
+2025-11-18 18:20:14 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:20:15 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:20:15 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:20:21 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:20:22 | [32mINFO[0m | emotion_color_api | lifespan:49 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:20:22 | [32mINFO[0m | emotion_color_api | lifespan:53 |  Servidor de métricas iniciado
+2025-11-18 18:21:50 | [32mINFO[0m | emotion_color_api | lifespan:83 | 👋 Cerrando aplicación
+2025-11-18 18:21:57 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:21:57 | [32mINFO[0m | emotion_color_api | lifespan:50 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:21:57 | [32mINFO[0m | emotion_color_api | lifespan:54 |  Servidor de métricas iniciado
+2025-11-18 18:22:04 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:22:05 | [32mINFO[0m | emotion_color_api | lifespan:51 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:22:05 | [32mINFO[0m | emotion_color_api | lifespan:55 |  Servidor de métricas iniciado
+2025-11-18 18:22:44 | [32mINFO[0m | emotion_color_api | lifespan:85 | 👋 Cerrando aplicación
+2025-11-18 18:22:49 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:22:55 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:22:56 | [32mINFO[0m | emotion_color_api | lifespan:51 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:22:56 | [32mINFO[0m | emotion_color_api | lifespan:55 |  Servidor de métricas iniciado
+2025-11-18 18:23:00 | [32mINFO[0m | emotion_color_api | lifespan:85 | 👋 Cerrando aplicación
+2025-11-18 18:23:06 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:23:13 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:23:14 | [32mINFO[0m | emotion_color_api | lifespan:55 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:23:14 | [32mINFO[0m | emotion_color_api | lifespan:60 | ✅ Servidor de métricas iniciado
+2025-11-18 18:23:15 | [32mINFO[0m | emotion_color_api | lifespan:92 | ℹ️ Usuario admin ya existe
+2025-11-18 18:24:21 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:24:21 | [32mINFO[0m | emotion_color_api | lifespan:55 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:24:21 | [32mINFO[0m | emotion_color_api | lifespan:60 | ✅ Servidor de métricas iniciado
+2025-11-18 18:24:22 | [32mINFO[0m | emotion_color_api | lifespan:92 | ℹ️ Usuario admin ya existe
+2025-11-18 18:44:48 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:44:49 | [32mINFO[0m | emotion_color_api | lifespan:55 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:44:49 | [32mINFO[0m | emotion_color_api | lifespan:60 | ✅ Servidor de métricas iniciado
+2025-11-18 18:44:50 | [32mINFO[0m | emotion_color_api | lifespan:92 | ℹ️ Usuario admin ya existe
+2025-11-18 18:53:19 | [32mINFO[0m | emotion_color_api | lifespan:103 | 👋 Cerrando aplicación
+2025-11-18 18:55:25 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 18:55:26 | [32mINFO[0m | emotion_color_api | lifespan:55 | Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 18:55:27 | [32mINFO[0m | emotion_color_api | lifespan:92 | ℹ️ Usuario admin ya existe
+2025-11-18 18:57:25 | [32mINFO[0m | emotion_color_api | lifespan:103 | 👋 Cerrando aplicación
+2025-11-18 19:09:01 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 19:09:02 | [32mINFO[0m | emotion_color_api | lifespan:52 | 🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-18 19:09:02 | [32mINFO[0m | emotion_color_api | lifespan:57 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-18 19:09:03 | [32mINFO[0m | emotion_color_api | lifespan:87 | ℹ️ Usuario admin ya existe
+2025-11-20 18:51:44 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 18:53:03 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 18:56:34 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 19:03:14 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 19:03:16 | [32mINFO[0m | emotion_color_api | lifespan:52 | 🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-20 19:03:16 | [32mINFO[0m | emotion_color_api | lifespan:57 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-20 19:03:17 | [32mINFO[0m | emotion_color_api | lifespan:87 | ℹ️ Usuario admin ya existe
+2025-11-20 19:09:51 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 19:09:51 | [32mINFO[0m | emotion_color_api | lifespan:52 | 🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-20 19:09:51 | [32mINFO[0m | emotion_color_api | lifespan:57 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-20 19:09:52 | [32mINFO[0m | emotion_color_api | lifespan:87 | ℹ️ Usuario admin ya existe
+2025-11-20 19:27:07 | [32mINFO[0m | emotion_color_api | lifespan:97 |  Cerrando aplicación
+2025-11-20 19:28:33 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 19:28:34 | [32mINFO[0m | emotion_color_api | lifespan:52 | 🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-20 19:28:34 | [32mINFO[0m | emotion_color_api | lifespan:57 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-20 19:28:35 | [32mINFO[0m | emotion_color_api | lifespan:87 | ℹ️ Usuario admin ya existe
+2025-11-20 19:39:37 | [32mINFO[0m | emotion_color_api | lifespan:97 | 👋 Cerrando aplicación
+2025-11-20 19:39:43 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 19:39:43 | [32mINFO[0m | emotion_color_api | lifespan:52 | 🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-20 19:39:43 | [32mINFO[0m | emotion_color_api | lifespan:57 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-20 19:39:44 | [32mINFO[0m | emotion_color_api | lifespan:87 | ℹ️ Usuario admin ya existe
+2025-11-20 19:41:45 | [32mINFO[0m | emotion_color_api | lifespan:97 | 👋 Cerrando aplicación
+2025-11-20 19:41:49 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 19:41:49 | [32mINFO[0m | emotion_color_api | lifespan:52 | 🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-20 19:41:49 | [32mINFO[0m | emotion_color_api | lifespan:57 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-20 19:41:50 | [32mINFO[0m | emotion_color_api | lifespan:87 | ℹ️ Usuario admin ya existe
+2025-11-20 19:41:54 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-20 19:41:54 | [32mINFO[0m | emotion_color_api | lifespan:52 | 🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad
+2025-11-20 19:41:54 | [32mINFO[0m | emotion_color_api | lifespan:57 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-20 19:41:55 | [32mINFO[0m | emotion_color_api | lifespan:87 | ℹ️ Usuario admin ya existe
+2025-11-21 01:55:51 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 01:57:32 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 02:00:30 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 02:16:30 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 02:25:04 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api

@@ -1,0 +1,478 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "sentiment-analysis-dashboard",
+    "title": "🎨 Análisis de Sentimientos - Dashboard DevOps",
+    "tags": ["devops", "sentiment-analysis", "monitoring"],
+    "timezone": "browser",
+    "schemaVersion": 38,
+    "version": 1,
+    "refresh": "10s",
+    
+    "panels": [
+      {
+        "id": 1,
+        "gridPos": {"h": 8, "w": 6, "x": 0, "y": 0},
+        "type": "stat",
+        "title": "📊 Total de Paletas Creadas",
+        "targets": [
+          {
+            "expr": "sum(palettes_created_total)",
+            "legendFormat": "Total",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "mappings": [],
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "blue"},
+                {"value": 100, "color": "green"},
+                {"value": 1000, "color": "yellow"}
+              ]
+            },
+            "unit": "short"
+          }
+        },
+        "options": {
+          "colorMode": "value",
+          "graphMode": "area",
+          "justifyMode": "auto",
+          "orientation": "auto",
+          "reduceOptions": {
+            "values": false,
+            "calcs": ["lastNotNull"]
+          },
+          "textMode": "auto"
+        }
+      },
+      
+      {
+        "id": 2,
+        "gridPos": {"h": 8, "w": 6, "x": 6, "y": 0},
+        "type": "stat",
+        "title": "👥 Total de Usuarios",
+        "targets": [
+          {
+            "expr": "sum(total_palettes_in_db) / 5",
+            "legendFormat": "Usuarios Aprox",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "blue"},
+                {"value": 10, "color": "green"},
+                {"value": 100, "color": "yellow"}
+              ]
+            },
+            "unit": "short"
+          }
+        }
+      },
+      
+      {
+        "id": 3,
+        "gridPos": {"h": 8, "w": 6, "x": 12, "y": 0},
+        "type": "stat",
+        "title": "⚡ Requests por Minuto",
+        "targets": [
+          {
+            "expr": "sum(rate(api_requests_total[1m])) * 60",
+            "legendFormat": "RPM",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "red"},
+                {"value": 1, "color": "yellow"},
+                {"value": 10, "color": "green"}
+              ]
+            },
+            "unit": "reqps",
+            "decimals": 2
+          }
+        }
+      },
+      
+      {
+        "id": 4,
+        "gridPos": {"h": 8, "w": 6, "x": 18, "y": 0},
+        "type": "stat",
+        "title": "❌ Tasa de Errores",
+        "targets": [
+          {
+            "expr": "(sum(rate(api_requests_total{status=\"5xx\"}[5m])) / sum(rate(api_requests_total[5m]))) * 100",
+            "legendFormat": "Error %",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "green"},
+                {"value": 1, "color": "yellow"},
+                {"value": 5, "color": "red"}
+              ]
+            },
+            "unit": "percent",
+            "decimals": 2
+          }
+        }
+      },
+      
+      {
+        "id": 5,
+        "gridPos": {"h": 10, "w": 12, "x": 0, "y": 8},
+        "type": "piechart",
+        "title": "😊 Distribución de Sentimientos",
+        "targets": [
+          {
+            "expr": "sum by (sentiment_type) (palettes_created_total)",
+            "legendFormat": "{{sentiment_type}}",
+            "refId": "A"
+          }
+        ],
+        "options": {
+          "legend": {
+            "displayMode": "list",
+            "placement": "right",
+            "values": ["value", "percent"]
+          },
+          "pieType": "donut",
+          "tooltip": {"mode": "single"}
+        }
+      },
+      
+      {
+        "id": 6,
+        "gridPos": {"h": 10, "w": 12, "x": 12, "y": 8},
+        "type": "timeseries",
+        "title": "📈 Evolución de Sentimientos en el Tiempo",
+        "targets": [
+          {
+            "expr": "sum by (sentiment_type) (rate(palettes_created_total[5m]))",
+            "legendFormat": "{{sentiment_type}}",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "drawStyle": "line",
+              "lineInterpolation": "smooth",
+              "fillOpacity": 30,
+              "stacking": {"mode": "normal"}
+            }
+          }
+        }
+      },
+      
+      {
+        "id": 7,
+        "gridPos": {"h": 10, "w": 24, "x": 0, "y": 18},
+        "type": "timeseries",
+        "title": "⏱️ Latencia de Requests (p50, p95, p99)",
+        "targets": [
+          {
+            "expr": "histogram_quantile(0.50, sum(rate(request_duration_seconds_bucket[5m])) by (le))",
+            "legendFormat": "p50",
+            "refId": "A"
+          },
+          {
+            "expr": "histogram_quantile(0.95, sum(rate(request_duration_seconds_bucket[5m])) by (le))",
+            "legendFormat": "p95",
+            "refId": "B"
+          },
+          {
+            "expr": "histogram_quantile(0.99, sum(rate(request_duration_seconds_bucket[5m])) by (le))",
+            "legendFormat": "p99",
+            "refId": "C"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "unit": "s",
+            "custom": {
+              "drawStyle": "line",
+              "lineInterpolation": "smooth",
+              "fillOpacity": 0
+            }
+          }
+        }
+      },
+      
+      {
+        "id": 8,
+        "gridPos": {"h": 8, "w": 12, "x": 0, "y": 28},
+        "type": "bargauge",
+        "title": "🔬 Métodos de Análisis Más Usados",
+        "targets": [
+          {
+            "expr": "sum by (analysis_method) (palettes_created_total)",
+            "legendFormat": "{{analysis_method}}",
+            "refId": "A"
+          }
+        ],
+        "options": {
+          "orientation": "horizontal",
+          "displayMode": "gradient",
+          "showUnfilled": true
+        }
+      },
+      
+      {
+        "id": 9,
+        "gridPos": {"h": 8, "w": 12, "x": 12, "y": 28},
+        "type": "gauge",
+        "title": "🎯 Score de Confianza Promedio",
+        "targets": [
+          {
+            "expr": "histogram_quantile(0.50, sum(rate(confidence_scores_bucket[5m])) by (le))",
+            "legendFormat": "Confianza Media",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "unit": "percentunit",
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "red"},
+                {"value": 0.5, "color": "yellow"},
+                {"value": 0.7, "color": "green"}
+              ]
+            },
+            "min": 0,
+            "max": 1
+          }
+        }
+      },
+      
+      {
+        "id": 10,
+        "gridPos": {"h": 8, "w": 8, "x": 0, "y": 36},
+        "type": "stat",
+        "title": "💻 Uso de CPU",
+        "targets": [
+          {
+            "expr": "system_cpu_usage_percent",
+            "legendFormat": "CPU %",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "green"},
+                {"value": 60, "color": "yellow"},
+                {"value": 80, "color": "red"}
+              ]
+            },
+            "unit": "percent"
+          }
+        }
+      },
+      
+      {
+        "id": 11,
+        "gridPos": {"h": 8, "w": 8, "x": 8, "y": 36},
+        "type": "stat",
+        "title": "🧠 Uso de Memoria",
+        "targets": [
+          {
+            "expr": "(system_memory_usage_bytes / (1024*1024*1024))",
+            "legendFormat": "RAM GB",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "green"},
+                {"value": 4, "color": "yellow"},
+                {"value": 7, "color": "red"}
+              ]
+            },
+            "unit": "decgbytes",
+            "decimals": 2
+          }
+        }
+      },
+      
+      {
+        "id": 12,
+        "gridPos": {"h": 8, "w": 8, "x": 16, "y": 36},
+        "type": "stat",
+        "title": "💾 Uso de Disco",
+        "targets": [
+          {
+            "expr": "system_disk_usage_percent{mount_point=\"/\"}",
+            "legendFormat": "Disco %",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "green"},
+                {"value": 70, "color": "yellow"},
+                {"value": 85, "color": "red"}
+              ]
+            },
+            "unit": "percent"
+          }
+        }
+      },
+      
+      {
+        "id": 13,
+        "gridPos": {"h": 10, "w": 24, "x": 0, "y": 44},
+        "type": "table",
+        "title": "🚨 Alertas Activas",
+        "targets": [
+          {
+            "expr": "ALERTS{alertstate=\"firing\"}",
+            "format": "table",
+            "refId": "A"
+          }
+        ],
+        "transformations": [
+          {
+            "id": "organize",
+            "options": {
+              "excludeByName": {"__name__": true, "job": true},
+              "indexByName": {},
+              "renameByName": {
+                "alertname": "Alerta",
+                "severity": "Severidad",
+                "description": "Descripción"
+              }
+            }
+          }
+        ]
+      },
+      
+      {
+        "id": 14,
+        "gridPos": {"h": 10, "w": 12, "x": 0, "y": 54},
+        "type": "timeseries",
+        "title": "🔄 Tasa de Creación de Paletas",
+        "targets": [
+          {
+            "expr": "rate(palettes_created_total[5m])",
+            "legendFormat": "Creación/seg",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "drawStyle": "bars",
+              "fillOpacity": 80
+            },
+            "unit": "ops"
+          }
+        }
+      },
+      
+      {
+        "id": 15,
+        "gridPos": {"h": 10, "w": 12, "x": 12, "y": 54},
+        "type": "timeseries",
+        "title": "🗑️ Tasa de Eliminación de Paletas",
+        "targets": [
+          {
+            "expr": "rate(palettes_deleted_total[5m])",
+            "legendFormat": "Eliminación/seg",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "custom": {
+              "drawStyle": "bars",
+              "fillOpacity": 80
+            },
+            "color": {"mode": "fixed", "fixedColor": "red"},
+            "unit": "ops"
+          }
+        }
+      }
+    ],
+    
+    "templating": {
+      "list": [
+        {
+          "name": "datasource",
+          "type": "datasource",
+          "query": "prometheus",
+          "current": {
+            "value": "Prometheus",
+            "text": "Prometheus"
+          }
+        },
+        {
+          "name": "timerange",
+          "type": "interval",
+          "query": "5m,15m,1h,6h,1d",
+          "current": {
+            "value": "15m",
+            "text": "15m"
+          }
+        }
+      ]
+    },
+    
+    "time": {
+      "from": "now-1h",
+      "to": "now"
+    },
+    
+    "timepicker": {
+      "refresh_intervals": ["5s", "10s", "30s", "1m", "5m", "15m"]
+    },
+    
+    "annotations": {
+      "list": [
+        {
+          "datasource": "Prometheus",
+          "enable": true,
+          "expr": "ALERTS{alertstate=\"firing\"}",
+          "iconColor": "red",
+          "name": "Alertas",
+          "tagKeys": "alertname",
+          "textFormat": "{{ alertname }}: {{ description }}",
+          "titleFormat": "Alerta"
+        }
+      ]
+    }
+  },
+  
+  "overwrite": true
+}

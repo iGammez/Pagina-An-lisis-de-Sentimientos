@@ -1,21 +1,194 @@
+version: '3.8'
+
+# ================================================
+# PROYECTO: Sistema de Análisis de Sentimientos con DevOps
+# Incluye: Backend, Frontend, Prometheus, Grafana
+# ================================================
+
 services:
+  # ================================================
+  # BACKEND - API FastAPI
+  # ================================================
   backend:
-    build: ./backend
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: emotion-backend
     ports:
-      - "8000:8000"  # Este está bien
+      - "8000:8000"
     volumes:
       - ./backend:/app
       - ./data:/app/data
+      - ./logs:/app/logs
+      - ./security_reports:/app/security_reports
     environment:
       - DATABASE_URL=sqlite:///./data/palettes.db
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-jwt-super-secret-key-change-in-production-32-chars}
+      - ENCRYPTION_KEY=${ENCRYPTION_KEY:-encryption-key-change-in-prod-32}
+      - JWT_ALGORITHM=HS256
+      - ACCESS_TOKEN_EXPIRE_MINUTES=30
+      - PYTHONUNBUFFERED=1
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
     restart: unless-stopped
+    networks:
+      - emotion-network
+    labels:
+      - "com.emotion.service=backend"
+      - "com.emotion.description=Backend API FastAPI"
 
+  # ================================================
+  # FRONTEND - Nginx
+  # ================================================
   frontend:
     image: nginx:alpine
+    container_name: emotion-frontend
     ports:
-      - "8081:80"  # ⬅️ CAMBIAR de 8080 a 8081
+      - "8081:80"
     volumes:
       - ./frontend:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
     depends_on:
       - backend
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
     restart: unless-stopped
+    networks:
+      - emotion-network
+    labels:
+      - "com.emotion.service=frontend"
+      - "com.emotion.description=Frontend Nginx"
+
+  # ================================================
+  # PROMETHEUS - Monitoreo de Métricas
+  # ================================================
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: emotion-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/prometheus/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--storage.tsdb.retention.time=30d'
+      - '--storage.tsdb.retention.size=10GB'
+      - '--web.console.libraries=/usr/share/prometheus/console_libraries'
+      - '--web.console.templates=/usr/share/prometheus/consoles'
+      - '--web.enable-lifecycle'
+    depends_on:
+      - backend
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:9090/-/healthy"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+    networks:
+      - emotion-network
+    labels:
+      - "com.emotion.service=prometheus"
+      - "com.emotion.description=Prometheus Metrics"
+
+  # ================================================
+  # GRAFANA - Visualización de Métricas
+  # ================================================
+  grafana:
+    image: grafana/grafana:latest
+    container_name: emotion-grafana
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/etc/grafana/dashboards:ro
+    environment:
+      - GF_SECURITY_ADMIN_USER=${GRAFANA_USER:-admin}
+      - GF_SECURITY_ADMIN_PASSWORD=${GRAFANA_PASSWORD:-admin}
+      - GF_USERS_ALLOW_SIGN_UP=false
+      - GF_SERVER_ROOT_URL=http://localhost:3000
+      - GF_INSTALL_PLUGINS=grafana-piechart-panel,grafana-clock-panel
+      - GF_AUTH_ANONYMOUS_ENABLED=false
+    depends_on:
+      - prometheus
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:3000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+    networks:
+      - emotion-network
+    labels:
+      - "com.emotion.service=grafana"
+      - "com.emotion.description=Grafana Dashboards"
+
+  # ================================================
+  # ALERTMANAGER (Opcional) - Gestión de Alertas
+  # ================================================
+  # alertmanager:
+  #   image: prom/alertmanager:latest
+  #   container_name: emotion-alertmanager
+  #   ports:
+  #     - "9093:9093"
+  #   volumes:
+  #     - ./monitoring/alertmanager:/etc/alertmanager
+  #   command:
+  #     - '--config.file=/etc/alertmanager/config.yml'
+  #     - '--storage.path=/alertmanager'
+  #   restart: unless-stopped
+  #   networks:
+  #     - emotion-network
+
+  # ================================================
+  # NODE EXPORTER (Opcional) - Métricas del Sistema
+  # ================================================
+  # node-exporter:
+  #   image: prom/node-exporter:latest
+  #   container_name: emotion-node-exporter
+  #   ports:
+  #     - "9100:9100"
+  #   command:
+  #     - '--path.procfs=/host/proc'
+  #     - '--path.sysfs=/host/sys'
+  #     - '--collector.filesystem.mount-points-exclude=^/(sys|proc|dev|host|etc)($$|/)'
+  #   volumes:
+  #     - /proc:/host/proc:ro
+  #     - /sys:/host/sys:ro
+  #     - /:/rootfs:ro
+  #   restart: unless-stopped
+  #   networks:
+  #     - emotion-network
+
+# ================================================
+# VOLÚMENES PERSISTENTES
+# ================================================
+volumes:
+  prometheus-data:
+    driver: local
+    labels:
+      - "com.emotion.volume=prometheus-data"
+  
+  grafana-data:
+    driver: local
+    labels:
+      - "com.emotion.volume=grafana-data"
+
+# ================================================
+# RED PERSONALIZADA
+# ================================================
+networks:
+  emotion-network:
+    driver: bridge
+    labels:
+      - "com.emotion.network=main"

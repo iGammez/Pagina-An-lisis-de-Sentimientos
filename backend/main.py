@@ -12,7 +12,8 @@ import colorsys
 from typing import Optional
 import time
 from contextlib import asynccontextmanager
-from datetime import datetime, timedelta
+from datetime import datetime
+import os
 
 # Importar sistema de logging y métricas
 from logger_config import app_logger, event_logger
@@ -22,21 +23,21 @@ from metrics import (
     update_database_metrics, set_app_info, metrics_exporter
 )
 
-# Importar sistema de autenticación y encriptación
+# Importar autenticación y encriptación
 from auth import (
     get_password_hash, verify_password, create_access_token,
     get_current_user, get_current_active_user, get_current_admin,
     require_permission, UserRole
 )
-from encryption import encrypt_data, decrypt_data, encrypt_dict, decrypt_dict
-from schemas import UserCreate, UserResponse, UserLogin, Token, PasswordChange
-import models_auth
+from encryption import encrypt_data, decrypt_data
+from schemas import UserCreate, UserResponse, Token, PasswordChange
 
 import models
+import models_auth
 from database import SessionLocal, engine
 from color_generator import AdvancedColorGenerator
 
-# Crear tablas (incluye las nuevas de autenticación)
+# Crear tablas
 models.Base.metadata.create_all(bind=engine)
 models_auth.Base.metadata.create_all(bind=engine)
 
@@ -46,17 +47,20 @@ set_app_info(version="2.0.0", python_version="3.12")
 # Lifespan
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    app_logger.info("Iniciando Emotion Color Palette API v2.0 con Seguridad")
+    """Gestiona el ciclo de vida de la aplicación"""
+    # ========== STARTUP ==========
+    app_logger.info("🚀 Iniciando Emotion Color Palette API v2.0 con Seguridad")
     
+    # Iniciar métricas
     try:
         metrics_exporter.start_server()
-        app_logger.info(" Servidor de métricas iniciado")
+        app_logger.info("✅ Servidor de métricas iniciado en puerto 9090")
     except Exception as e:
-        app_logger.error(f" Error en métricas: {e}")
+        app_logger.error(f"⚠️ Error en métricas: {e}")
     
     update_system_metrics()
     
-    # Crear usuario admin por defecto si no existe
+    # Crear usuario admin por defecto
     db = SessionLocal()
     try:
         admin_user = db.query(models_auth.User).filter(
@@ -64,27 +68,37 @@ async def lifespan(app: FastAPI):
         ).first()
         
         if not admin_user:
+            # CONTRASEÑA CORTA (máximo 72 bytes para bcrypt)
+            admin_password = "Admin123!"  # ← 10 caracteres
+            
             admin_user = models_auth.User(
                 username="admin",
                 email="admin@emotion-color.com",
-                hashed_password=get_password_hash("admin123"),
-                full_name="Administrador",
-                role=UserRole.ADMIN
+                hashed_password=get_password_hash(admin_password),
+                full_name="Administrador del Sistema",
+                role=UserRole.ADMIN,
+                phone=encrypt_data("555-0000"),  # ← ENCRIPTADO
+                address=encrypt_data("Oficina Central")  # ← ENCRIPTADO
             )
             db.add(admin_user)
             db.commit()
-            app_logger.info(" Usuario admin creado (admin/admin123)")
+            app_logger.info("✅ Usuario admin creado (admin/Admin123!)")
+        else:
+            app_logger.info("ℹ️ Usuario admin ya existe")
     except Exception as e:
-        app_logger.error(f"Error creando admin: {e}")
+        app_logger.error(f"❌ Error creando admin: {e}")
+        db.rollback()
     finally:
         db.close()
     
     yield
+    
+    # ========== SHUTDOWN ==========
     app_logger.info("👋 Cerrando aplicación")
 
 app = FastAPI(
     title="Emotion Color Palette API",
-    description="API con autenticación, encriptación y monitoreo completo",
+    description="API con autenticación, encriptación y análisis de sentimientos",
     version="2.0.0",
     lifespan=lifespan
 )
@@ -92,7 +106,7 @@ app = FastAPI(
 # CORS
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["*"], #Asegurar 
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -118,17 +132,17 @@ async def log_requests(request: Request, call_next):
         
         return response
     except Exception as e:
-        app_logger.error(f" Error: {e}", exc_info=True)
+        app_logger.error(f"❌ Error: {e}", exc_info=True)
         record_error("request_processing", "error")
         raise
 
+# Analizadores
 vader_analyzer = SentimentIntensityAnalyzer()
 
-# Pydantic Models (existentes)
+# Modelos Pydantic
 class TextInput(BaseModel):
     text: str
     method: str = "hybrid"
-    language: Optional[str] = "auto"
 
     @validator('text')
     def validate_text(cls, v):
@@ -168,14 +182,14 @@ def get_db():
     finally:
         db.close()
 
-# Funciones auxiliares (mismas que antes)
+# Funciones auxiliares
 def translate_text(text: str, target_lang: str = 'en') -> str:
     try:
         translated = GoogleTranslator(source='auto', target=target_lang).translate(text)
         record_translation("auto", target_lang)
         return translated if translated else text
     except Exception as e:
-        app_logger.warning(f" Error traducción: {e}")
+        app_logger.warning(f"⚠️ Error traducción: {e}")
         return text
 
 def analyze_with_textblob(text: str) -> tuple[float, float]:
@@ -192,6 +206,7 @@ def hybrid_analysis(text: str) -> tuple[float, float, dict]:
     combined_polarity = (vader_polarity * 0.6) + (tb_polarity * 0.4)
     agreement = 1 - abs(tb_polarity - vader_polarity) / 2
     confidence = max(0.3, agreement)
+    
     analysis_details = {
         "textblob_polarity": round(tb_polarity, 3),
         "vader_compound": round(vader_polarity, 3),
@@ -201,6 +216,7 @@ def hybrid_analysis(text: str) -> tuple[float, float, dict]:
 
 def get_enhanced_sentiment(polarity: float, confidence: float = 1.0) -> tuple[str, str, dict]:
     intensity_factor = abs(polarity) * confidence
+    
     if polarity > 0.6: sentiment_key = "very_positive"
     elif polarity > 0.3: sentiment_key = "positive"
     elif polarity > 0.05: sentiment_key = "slightly_positive"
@@ -224,6 +240,7 @@ def generate_dynamic_palette(polarity: float, confidence: float) -> list[str]:
     base_hue = np.interp(polarity, [-1, 1], [0, 120]) / 360.0
     base_saturation = np.interp(confidence, [0, 1], [0.45, 0.95])
     base_lightness = np.interp(abs(polarity), [0, 1], [0.9, 0.5])
+
     palette_hsl = [
         (base_hue, base_saturation, min(0.95, base_lightness + 0.15)),
         ((base_hue - 30/360.0) % 1.0, base_saturation, base_lightness),
@@ -231,6 +248,7 @@ def generate_dynamic_palette(polarity: float, confidence: float) -> list[str]:
         ((base_hue + 30/360.0) % 1.0, base_saturation, base_lightness),
         (base_hue, base_saturation, max(0.2, base_lightness - 0.15))
     ]
+
     palette_hex = []
     for h, s, l in palette_hsl:
         rgb = colorsys.hls_to_rgb(h, l, s)
@@ -239,38 +257,31 @@ def generate_dynamic_palette(polarity: float, confidence: float) -> list[str]:
     return palette_hex
 
 # ============================================================================
-# ENDPOINTS DE AUTENTICACIÓN (NUEVOS)
+# ENDPOINTS DE AUTENTICACIÓN
 # ============================================================================
 
 @app.post("/register", response_model=UserResponse, status_code=status.HTTP_201_CREATED)
 def register_user(user: UserCreate, db: Session = Depends(get_db)):
-    """Registrar nuevo usuario"""
-    app_logger.info(f" Registro de usuario: {user.username}")
+    """Registrar nuevo usuario con datos encriptados"""
+    app_logger.info(f"📝 Registro de usuario: {user.username}")
     
-    # Verificar si el usuario ya existe
-    existing_user = db.query(models_auth.User).filter(
+    # Verificar si existe
+    existing = db.query(models_auth.User).filter(
         (models_auth.User.username == user.username) | 
         (models_auth.User.email == user.email)
     ).first()
     
-    if existing_user:
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="Usuario o email ya registrado"
-        )
+    if existing:
+        raise HTTPException(status_code=400, detail="Usuario o email ya existe")
     
-    # Encriptar datos sensibles
-    phone_encrypted = encrypt_data(user.phone) if user.phone else None
-    address_encrypted = encrypt_data(user.address) if user.address else None
-    
-    # Crear usuario
+    # Crear usuario con datos encriptados
     db_user = models_auth.User(
         username=user.username,
         email=user.email,
         hashed_password=get_password_hash(user.password),
         full_name=user.full_name,
-        phone=phone_encrypted,
-        address=address_encrypted,
+        phone=encrypt_data(user.phone) if user.phone else None,  # ← ENCRIPTADO
+        address=encrypt_data(user.address) if user.address else None,  # ← ENCRIPTADO
         role=UserRole.USER
     )
     
@@ -278,22 +289,37 @@ def register_user(user: UserCreate, db: Session = Depends(get_db)):
     db.commit()
     db.refresh(db_user)
     
-    app_logger.info(f" Usuario {user.username} registrado exitosamente")
+    app_logger.info(f"✅ Usuario {user.username} registrado")
     return db_user
 
+from fastapi import Form, Depends, HTTPException, status
+from sqlalchemy.orm import Session
+from datetime import datetime
+
+
+class LoginForm:
+    def __init__(
+        self,
+        username: str = Form(...),
+        password: str = Form(...),
+        grant_type: str = Form(default="password")
+    ):
+        self.username = username
+        self.password = password
+        self.grant_type = grant_type
+
+
 @app.post("/token", response_model=Token)
-def login(form_data: OAuth2PasswordRequestForm = Depends(), db: Session = Depends(get_db)):
-    """Login y obtención de token JWT"""
-    app_logger.info(f" Intento de login: {form_data.username}")
+def login(form_data: LoginForm = Depends(), db: Session = Depends(get_db)):
+    """Login con JWT"""
+    app_logger.info(f"🔐 Login: {form_data.username}")
     
-    # Buscar usuario
     user = db.query(models_auth.User).filter(
         models_auth.User.username == form_data.username
     ).first()
     
     if not user or not verify_password(form_data.password, user.hashed_password):
-        app_logger.warning(f" Login fallido para: {form_data.username}")
-        record_error("authentication_failed", "warning")
+        app_logger.warning(f"❌ Login fallido: {form_data.username}")
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Credenciales incorrectas",
@@ -301,21 +327,16 @@ def login(form_data: OAuth2PasswordRequestForm = Depends(), db: Session = Depend
         )
     
     if not user.is_active:
-        raise HTTPException(
-            status_code=status.HTTP_403_FORBIDDEN,
-            detail="Usuario desactivado"
-        )
+        raise HTTPException(status_code=403, detail="Usuario desactivado")
     
-    # Actualizar último login
     user.last_login = datetime.utcnow()
     db.commit()
     
-    # Crear token
     access_token = create_access_token(
         data={"sub": user.username, "role": user.role}
     )
     
-    app_logger.info(f"Login exitoso: {user.username}")
+    app_logger.info(f"✅ Login exitoso: {user.username}")
     
     return {
         "access_token": access_token,
@@ -323,9 +344,13 @@ def login(form_data: OAuth2PasswordRequestForm = Depends(), db: Session = Depend
         "user": user
     }
 
+
 @app.get("/users/me", response_model=UserResponse)
-async def get_current_user_info(current_user: dict = Depends(get_current_active_user), db: Session = Depends(get_db)):
-    """Obtener información del usuario actual"""
+async def get_current_user_info(
+    current_user: dict = Depends(get_current_active_user),
+    db: Session = Depends(get_db)
+):
+    """Obtener info del usuario actual (con datos desencriptados)"""
     user = db.query(models_auth.User).filter(
         models_auth.User.username == current_user["username"]
     ).first()
@@ -333,7 +358,7 @@ async def get_current_user_info(current_user: dict = Depends(get_current_active_
     if not user:
         raise HTTPException(status_code=404, detail="Usuario no encontrado")
     
-    # Desencriptar datos sensibles
+    # DESENCRIPTAR datos para mostrar
     if user.phone:
         user.phone = decrypt_data(user.phone)
     if user.address:
@@ -341,70 +366,34 @@ async def get_current_user_info(current_user: dict = Depends(get_current_active_
     
     return user
 
-@app.put("/users/me/password")
-async def change_password(
-    password_data: PasswordChange,
-    current_user: dict = Depends(get_current_active_user),
-    db: Session = Depends(get_db)
-):
-    """Cambiar contraseña del usuario"""
-    user = db.query(models_auth.User).filter(
-        models_auth.User.username == current_user["username"]
-    ).first()
-    
-    if not verify_password(password_data.old_password, user.hashed_password):
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="Contraseña actual incorrecta"
-        )
-    
-    user.hashed_password = get_password_hash(password_data.new_password)
-    db.commit()
-    
-    app_logger.info(f"🔑 Contraseña cambiada para usuario: {user.username}")
-    return {"message": "Contraseña actualizada exitosamente"}
-
-@app.get("/users", response_model=list[UserResponse])
-async def list_users(
-    current_user: dict = Depends(get_current_admin),
-    db: Session = Depends(get_db)
-):
-    """Listar todos los usuarios (solo admin)"""
-    users = db.query(models_auth.User).all()
-    return users
-
 # ============================================================================
-# ENDPOINTS EXISTENTES CON AUTENTICACIÓN
+# ENDPOINTS PRINCIPALES (CON AUTENTICACIÓN)
 # ============================================================================
 
 @app.get("/")
 async def root():
-    return {"message": "Emotion Color Palette API v2.0 con Seguridad", "version": "2.0.0"}
+    return {"message": "Emotion Color Palette API v2.0", "features": ["auth", "encryption"]}
 
 @app.get("/health")
-async def health_check():
-    return {
-        "status": "healthy",
-        "features": ["authentication", "encryption", "logging", "metrics"]
-    }
+async def health():
+    return {"status": "healthy", "security": "enabled"}
 
 @app.get("/metrics")
 async def get_metrics():
-    """Métricas Prometheus"""
     metrics_text = metrics_exporter.get_metrics_text()
     return Response(content=metrics_text, media_type="text/plain")
 
 @app.post("/analyze", response_model=AnalysisResponse)
 def analyze_text(
     request: TextInput,
-    current_user: dict = Depends(require_permission("create_palette")),
+    current_user: dict = Depends(require_permission("create_palette")),  # ← REQUIERE AUTH
     db: Session = Depends(get_db)
 ):
     """Analizar texto (requiere autenticación)"""
     start_time = time.time()
     
     try:
-        app_logger.info(f" Análisis por usuario: {current_user['username']}")
+        app_logger.info(f"🔍 Análisis por {current_user['username']}")
         
         original_text = request.text
         translated_text = translate_text(original_text)
@@ -440,11 +429,6 @@ def analyze_text(
             emotion_details = {
                 "emotion": palette_info["emotion"],
                 "description": "Paleta de respaldo",
-                "temperature": "neutral",
-                "harmony": "basic",
-                "mood": "neutral",
-                "energy": "medium",
-                "color_meanings": [],
                 "analysis": analysis_details
             }
         
@@ -460,7 +444,7 @@ def analyze_text(
             "emotion_details": emotion_details
         }
         
-        # Guardar paleta asociada al usuario
+        # Guardar asociado al usuario
         try:
             user = db.query(models_auth.User).filter(
                 models_auth.User.username == current_user["username"]
@@ -480,9 +464,9 @@ def analyze_text(
             )
             db.add(db_palette)
             db.commit()
-            app_logger.info(f" Paleta guardada (user_id: {user.id})")
+            app_logger.info(f"💾 Paleta guardada (user: {user.id})")
         except Exception as e:
-            app_logger.error(f" Error guardando paleta: {e}")
+            app_logger.error(f"❌ Error BD: {e}")
         
         execution_time = time.time() - start_time
         record_palette_created(sentiment_label, request.method, polarity, confidence)
@@ -490,7 +474,6 @@ def analyze_text(
             original_text, sentiment_label, dynamic_colors,
             request.method, confidence, execution_time
         )
-        update_database_metrics(db)
         
         return AnalysisResponse(**response_data)
         
@@ -498,61 +481,48 @@ def analyze_text(
         record_error("validation", "warning")
         raise HTTPException(status_code=400, detail=str(ve))
     except Exception as e:
-        app_logger.error(f" Error: {e}", exc_info=True)
+        app_logger.error(f"❌ Error: {e}", exc_info=True)
         record_error("analysis", "critical")
         raise HTTPException(status_code=500, detail="Error interno")
 
 @app.get("/gallery")
 def get_gallery(
+    current_user: dict = Depends(require_permission("view_palette")),  # ← REQUIERE AUTH
     limit: int = 50,
-    current_user: dict = Depends(require_permission("view_palette")),
     db: Session = Depends(get_db)
 ):
-    """Ver galería de paletas (requiere autenticación)"""
-    start_time = time.time()
-    try:
-        limit = min(limit, 100)
-        
-        # Si es admin, ver todas las paletas
-        if current_user["role"] == UserRole.ADMIN:
-            palettes = db.query(models_auth.PaletteWithUser).order_by(
-                models_auth.PaletteWithUser.created_at.desc()
-            ).limit(limit).all()
-        else:
-            # Usuario normal solo ve sus propias paletas
-            user = db.query(models_auth.User).filter(
-                models_auth.User.username == current_user["username"]
-            ).first()
-            palettes = db.query(models_auth.PaletteWithUser).filter(
-                models_auth.PaletteWithUser.user_id == user.id
-            ).order_by(
-                models_auth.PaletteWithUser.created_at.desc()
-            ).limit(limit).all()
-        
-        execution_time = time.time() - start_time
-        event_logger.log_gallery_viewed(len(palettes), execution_time)
-        
-        # Convertir a dict para serialización
-        palette_list = [
-            {
-                "id": p.id,
-                "input_text": p.input_text,
-                "colors": p.colors,
-                "sentiment_label": p.sentiment_label,
-                "created_at": p.created_at.isoformat() if p.created_at else None
-            }
-            for p in palettes
-        ]
-        
-        return {"total": len(palette_list), "palettes": palette_list}
-    except Exception as e:
-        app_logger.error(f" Error en galería: {e}")
-        return {"total": 0, "palettes": []}
+    """Ver galería (solo paletas del usuario o todas si es admin)"""
+    limit = min(limit, 100)
+    
+    if current_user["role"] == UserRole.ADMIN:
+        palettes = db.query(models_auth.PaletteWithUser).order_by(
+            models_auth.PaletteWithUser.created_at.desc()
+        ).limit(limit).all()
+    else:
+        user = db.query(models_auth.User).filter(
+            models_auth.User.username == current_user["username"]
+        ).first()
+        palettes = db.query(models_auth.PaletteWithUser).filter(
+            models_auth.PaletteWithUser.user_id == user.id
+        ).order_by(
+            models_auth.PaletteWithUser.created_at.desc()
+        ).limit(limit).all()
+    
+    return {"total": len(palettes), "palettes": [
+        {
+            "id": p.id,
+            "input_text": p.input_text,
+            "colors": p.colors,
+            "sentiment_label": p.sentiment_label,
+            "created_at": p.created_at.isoformat() if p.created_at else None
+        }
+        for p in palettes
+    ]}
 
 @app.delete("/palettes/{palette_id}")
 def delete_palette(
     palette_id: int,
-    current_user: dict = Depends(get_current_active_user),
+    current_user: dict = Depends(get_current_active_user),  # ← REQUIERE AUTH
     db: Session = Depends(get_db)
 ):
     """Eliminar paleta (solo propietario o admin)"""
@@ -563,55 +533,37 @@ def delete_palette(
     if not palette:
         raise HTTPException(status_code=404, detail="Paleta no encontrada")
     
-    # Verificar permisos
     user = db.query(models_auth.User).filter(
         models_auth.User.username == current_user["username"]
     ).first()
     
+    # Solo el dueño o admin puede eliminar
     if palette.user_id != user.id and current_user["role"] != UserRole.ADMIN:
-        raise HTTPException(
-            status_code=403,
-            detail="No tienes permiso para eliminar esta paleta"
-        )
+        raise HTTPException(status_code=403, detail="Sin permiso")
     
     db.delete(palette)
     db.commit()
     
     record_palette_deleted("manual")
     event_logger.log_palette_deleted(palette_id, user_action=True)
-    update_database_metrics(db)
     
     return {"message": "Paleta eliminada", "id": palette_id}
 
 @app.get("/stats")
 def get_stats(
-    current_user: dict = Depends(require_permission("view_stats")),
+    current_user: dict = Depends(require_permission("view_stats")),  # ← REQUIERE AUTH
     db: Session = Depends(get_db)
 ):
     """Estadísticas (requiere autenticación)"""
-    try:
-        total_palettes = db.query(models_auth.PaletteWithUser).count()
-        total_users = db.query(models_auth.User).count()
-        
-        return {
-            "total_palettes": total_palettes,
-            "total_users": total_users,
-            "api_version": "2.0.0",
-            "security": "enabled"
-        }
-    except Exception as e:
-        app_logger.error(f" Error stats: {e}")
-        return {"total_palettes": 0, "total_users": 0}
-
-@app.post("/webhooks/alerts")
-async def webhook_alerts(request: Request):
-    """Webhook para alertas"""
-    try:
-        data = await request.json()
-        app_logger.warning(f" Alerta: {data}")
-        return {"status": "received"}
-    except Exception as e:
-        return {"status": "error"}
+    total_palettes = db.query(models_auth.PaletteWithUser).count()
+    total_users = db.query(models_auth.User).count()
+    
+    return {
+        "total_palettes": total_palettes,
+        "total_users": total_users,
+        "api_version": "2.0.0",
+        "security": "enabled"
+    }
 
 if __name__ == "__main__":
     import uvicorn

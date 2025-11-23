@@ -5,7 +5,7 @@ Cifra/descifra datos personales antes de guardar en BD
 
 from cryptography.fernet import Fernet
 from cryptography.hazmat.primitives import hashes
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.backends import default_backend
 import base64
 import os
@@ -15,7 +15,7 @@ ENCRYPTION_KEY = os.getenv("ENCRYPTION_KEY", "encriptacion-key-32-caracteres-lar
 
 def generate_key_from_password(password: str, salt: bytes = b'salt_') -> bytes:
     """Generar clave de encriptación desde password"""
-    kdf = PBKDF2(
+    kdf = PBKDF2HMAC(
         algorithm=hashes.SHA256(),
         length=32,
         salt=salt,

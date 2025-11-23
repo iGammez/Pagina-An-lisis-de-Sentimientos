@@ -23306,3 +23306,940 @@
 2025-11-18 16:31:44 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
 2025-11-18 17:27:29 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
 2025-11-18 18:21:44 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 20:21:45 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 20:40:11 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 20:48:59 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 20:53:04 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 20:53:31 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-18 20:54:38 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:12:16 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:12:20 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:13:41 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:15:09 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:15:51 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:15:54 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:16:01 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:16:32 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:16:38 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:20:12 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:20:15 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:21:56 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:22:47 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:22:51 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:23:03 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:23:12 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:29:09 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:29:09 | [32mINFO[0m | emotion_color_api | lifespan:38 | 🚀 Iniciando aplicación Emotion Color Palette API v2.0
+2025-11-19 00:29:09 | [32mINFO[0m | emotion_color_api | lifespan:43 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-19 00:29:10 | [32mINFO[0m | emotion_color_api | lifespan:48 | ✅ Métricas del sistema inicializadas
+2025-11-19 00:29:11 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:11 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:11 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:11 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:11 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:11 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:16 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:16 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:16 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:17 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:17 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:29:17 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:29:26 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:26 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.005s
+2025-11-19 00:29:26 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.005s
+2025-11-19 00:29:27 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:27 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.013s
+2025-11-19 00:29:27 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.013s
+2025-11-19 00:29:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:29:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.011s
+2025-11-19 00:29:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.011s
+2025-11-19 00:29:36 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:36 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.007s
+2025-11-19 00:29:36 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.007s
+2025-11-19 00:29:37 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:37 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:37 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:46 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:46 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.011s
+2025-11-19 00:29:46 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.011s
+2025-11-19 00:29:47 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:47 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:47 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:29:56 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:29:56 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:29:56 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:30:06 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:30:06 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:30:06 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:30:08 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:30:08 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.010s
+2025-11-19 00:30:08 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.010s
+2025-11-19 00:30:16 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:30:16 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.007s
+2025-11-19 00:30:16 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.007s
+2025-11-19 00:31:08 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:31:08 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.012s
+2025-11-19 00:31:08 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.012s
+2025-11-19 00:31:39 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:31:39 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.011s
+2025-11-19 00:31:39 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.011s
+2025-11-19 00:31:40 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /metrics desde 172.20.0.1
+2025-11-19 00:31:40 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /metrics | Status: 200 | Tiempo: 0.008s
+2025-11-19 00:31:40 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /metrics | Status: 200 | Tiempo: 0.008s
+2025-11-19 00:32:08 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:32:08 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.011s
+2025-11-19 00:32:08 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.011s
+2025-11-19 00:32:19 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:32:19 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.016s
+2025-11-19 00:32:19 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.016s
+2025-11-19 00:32:19 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /gallery desde 172.20.0.1
+2025-11-19 00:32:20 | [32mINFO[0m | emotion_color_api | log_gallery_viewed:182 | Galería visualizada | Total: 50 | Tiempo: 0.095s
+2025-11-19 00:32:20 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /gallery | Status: 200 | Tiempo: 0.138s
+2025-11-19 00:32:20 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /gallery | Status: 200 | Tiempo: 0.138s
+2025-11-19 00:32:49 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:32:49 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.012s
+2025-11-19 00:32:49 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.012s
+2025-11-19 00:32:53 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /docs desde 172.20.0.1
+2025-11-19 00:32:53 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /docs | Status: 200 | Tiempo: 0.008s
+2025-11-19 00:32:53 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /docs | Status: 200 | Tiempo: 0.008s
+2025-11-19 00:32:54 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /openapi.json desde 172.20.0.1
+2025-11-19 00:32:54 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /openapi.json | Status: 200 | Tiempo: 0.045s
+2025-11-19 00:32:54 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /openapi.json | Status: 200 | Tiempo: 0.045s
+2025-11-19 00:34:50 | [32mINFO[0m | emotion_color_api | lifespan:53 | 👋 Cerrando aplicación
+2025-11-19 00:34:55 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:55:01 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:57:28 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:57:28 | [32mINFO[0m | emotion_color_api | lifespan:38 | 🚀 Iniciando aplicación Emotion Color Palette API v2.0
+2025-11-19 00:57:28 | [32mINFO[0m | emotion_color_api | lifespan:43 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | lifespan:48 | ✅ Métricas del sistema inicializadas
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.037s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.037s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.044s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.044s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.051s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.051s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:29 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.119s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.119s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.125s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.125s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.131s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.131s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.088s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.088s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.062s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.062s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde unknown
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.080s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.080s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.087s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.087s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.092s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.092s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.091s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.091s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.080s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.080s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.082s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.082s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.083s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.083s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.084s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.084s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.081s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.080s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.080s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:30 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.059s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.059s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.042s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.042s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.044s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.044s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.073s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:31 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.075s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.074s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.074s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.079s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.079s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.078s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.074s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.074s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.082s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.082s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.080s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.080s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.079s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.079s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.074s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.074s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.076s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:32 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.070s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.069s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.071s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.073s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.072s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.067s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.052s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.052s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.047s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.047s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.046s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.046s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.046s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.046s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.042s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.042s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.045s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.045s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.048s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.048s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.055s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.055s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.061s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:33 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.066s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.058s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.058s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.052s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.052s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.052s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.052s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.051s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.065s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.068s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.053s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.047s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.047s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.046s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.046s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.045s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.045s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.054s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.058s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.058s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.055s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.055s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.056s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.058s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.058s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.061s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.061s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.060s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.059s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.062s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.064s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.063s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.057s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.048s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.048s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.042s
+2025-11-19 00:57:34 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.042s
+2025-11-19 00:57:36 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:36 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:57:36 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.008s
+2025-11-19 00:57:37 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: POST /webhooks/critical desde 172.20.0.3
+2025-11-19 00:57:37 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:57:37 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: POST /webhooks/critical | Status: 404 | Tiempo: 0.006s
+2025-11-19 00:57:42 | [32mINFO[0m | emotion_color_api | lifespan:53 | 👋 Cerrando aplicación
+2025-11-19 00:57:55 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 00:57:56 | [32mINFO[0m | emotion_color_api | lifespan:38 | 🚀 Iniciando aplicación Emotion Color Palette API v2.0
+2025-11-19 00:57:56 | [32mINFO[0m | emotion_color_api | lifespan:43 | ✅ Servidor de métricas iniciado en puerto 9090
+2025-11-19 00:57:57 | [32mINFO[0m | emotion_color_api | lifespan:48 | ✅ Métricas del sistema inicializadas
+2025-11-19 00:58:18 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /health desde 172.20.0.1
+2025-11-19 00:58:18 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /health | Status: 200 | Tiempo: 0.018s
+2025-11-19 00:58:18 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /health | Status: 200 | Tiempo: 0.018s
+2025-11-19 00:58:18 | [32mINFO[0m | emotion_color_api | log_requests:80 | 📥 Request: GET /favicon.ico desde 172.20.0.1
+2025-11-19 00:58:18 | [32mINFO[0m | emotion_color_api | log_api_call:213 | API: GET /favicon.ico | Status: 404 | Tiempo: 0.007s
+2025-11-19 00:58:18 | [32mINFO[0m | emotion_color_api | log_requests:97 | 📤 Response: GET /favicon.ico | Status: 404 | Tiempo: 0.007s
+2025-11-19 01:08:21 | [32mINFO[0m | emotion_color_api | lifespan:53 | 👋 Cerrando aplicación
+2025-11-19 01:08:24 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-19 02:29:00 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 00:38:46 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 00:46:12 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 00:46:17 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 00:47:06 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 00:48:16 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 00:49:05 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 00:51:05 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 01:27:41 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 01:41:49 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api
+2025-11-21 01:41:53 | [32mINFO[0m | emotion_color_api | setup_logging:130 | Sistema de logging inicializado para emotion_color_api

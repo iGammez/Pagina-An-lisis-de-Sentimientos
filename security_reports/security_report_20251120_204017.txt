@@ -1,0 +1,130 @@
+======================================================================
+REPORTE DE ANÁLISIS DE SEGURIDAD
+======================================================================
+Fecha: 2025-11-20 20:40:24
+Proyecto: Análisis Emocional a Color
+Total de vulnerabilidades encontradas: 11
+======================================================================
+
+RESUMEN POR SEVERIDAD:
+  🔴 Críticas: 0
+  🟠 Altas: 1
+  🟡 Medias: 1
+  🟢 Bajas/Info: 1
+
+======================================================================
+
+VULNERABILIDAD #1
+----------------------------------------------------------------------
+Tipo: Error de Análisis
+Severidad: Info
+Detalle: No se pudo ejecutar Safety: Expecting value: line 3 column 1 (char 2)
+
+VULNERABILIDAD #2
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: LOW
+Archivo: backend/color_generator.py
+Linea: 128
+Problema: Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+Confianza: HIGH
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #3
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: LOW
+Archivo: backend/color_generator.py
+Linea: 129
+Problema: Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+Confianza: HIGH
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #4
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: LOW
+Archivo: backend/color_generator.py
+Linea: 318
+Problema: Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+Confianza: HIGH
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #5
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: LOW
+Archivo: backend/color_generator.py
+Linea: 401
+Problema: Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+Confianza: HIGH
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #6
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: LOW
+Archivo: backend/color_generator.py
+Linea: 444
+Problema: Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+Confianza: HIGH
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #7
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: LOW
+Archivo: backend/main.py
+Linea: 72
+Problema: Possible hardcoded password: 'Admin123!'
+Confianza: MEDIUM
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #8
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: MEDIUM
+Archivo: backend/main.py
+Linea: 570
+Problema: Possible binding to all interfaces.
+Confianza: MEDIUM
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #9
+----------------------------------------------------------------------
+Tipo: Problema en Código
+Severidad: LOW
+Archivo: backend/metrics.py
+Linea: 277
+Problema: Try, Except, Pass detected.
+Confianza: HIGH
+Recomendacion: Revisar y corregir según mejores prácticas
+
+VULNERABILIDAD #10
+----------------------------------------------------------------------
+Tipo: Archivo Sensible Detectado
+Severidad: Media
+Archivo: data/palettes.db
+Problema: Archivo con datos sensibles en el repositorio
+Recomendacion: Asegurar que data/palettes.db esté en .gitignore y no se suba al repositorio
+
+VULNERABILIDAD #11
+----------------------------------------------------------------------
+Tipo: Configuración Faltante
+Severidad: Alta
+Problema: No existe archivo .gitignore
+Recomendacion: Crear .gitignore para excluir archivos sensibles
+
+======================================================================
+RECOMENDACIONES GENERALES:
+======================================================================
+1. Mantener todas las dependencias actualizadas
+2. Usar variables de entorno para credenciales
+3. Implementar autenticación y autorización
+4. Encriptar datos sensibles en la base de datos
+5. Configurar HTTPS en producción
+6. Implementar rate limiting en la API
+7. Realizar análisis de seguridad periódicos
+8. Mantener logs de seguridad
+9. Implementar validación de entrada estricta
+10. Configurar CORS apropiadamente
